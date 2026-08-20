@@ -1,0 +1,16 @@
+[De la prueba cientfica a la prueba pericial_ -- Vzquez, Carmen; -- 2021 -- dfd71a99d0288e9b783a9105a4898c62 -- Anna’s Archive (1).pdf](https://github.com/user-attachments/files/31283928/De.la.prueba.cientfica.a.la.prueba.pericial_.--.Vzquez.Carmen.--.2021.--.dfd71a99d0288e9b783a9105a4898c62.--.Anna.s.Archive.1.pdf)
+[Estándares_de_prueba_y_prueba_científica_Carmen_Vázquez (1).pdf](https://github.com/user-attachments/files/31283927/Estandares_de_prueba_y_prueba_cientifica_Carmen_Vazquez.1.pdf)
+[Memorias_sobre_jurisprudencia_electoral_criterios_emitidos_por_la_sala_superior_del_TEPJF_2016_2021.pdf](https://github.com/user-attachments/files/31283926/Memorias_sobre_jurisprudencia_electoral_criterios_emitidos_por_la_sala_superior_del_TEPJF_2016_2021.pdf)
+
+[Truth_Error_and_Criminal_Law_ An_Essay_in_Legal_Laudan_Larry (1).pdf](https://github.com/user-attachments/files/31283925/Truth_Error_and_Criminal_Law_.An_Essay_in_Legal_Laudan_Larry.1.pdf)
+
+[PRUEBA SIN CONVICCIÓN —ESTÁNDARES DE PRUEBA Y DEBIDO -- JORDI FERRAN BELTRAN -- 1ERA, 2021 -- Marcial Pons Ediciones Jurídicas y Sociales, S_A_ -- isbn13 9788413811079 -- 31922424f4392963fdc8b2ab91c47fa4 -- Ann (1).pdf](https://github.com/user-attachments/files/31283918/PRUEBA.SIN.CONVICCION.ESTANDARES.DE.PRUEBA.Y.DEBIDO.--.JORDI.FERRAN.BELTRAN.--.1ERA.2021.--.Marcial.Pons.Ediciones.Juridicas.y.Sociales.S_A_.--.isbn13.9788413811079.--.31922424f4392963fdc8b2ab91c47fa4.--.Ann.1.pdf)
+[The_Probable_and_the_Provable_Laurence_Jonathan_Cohen (1).pdf](https://github.com/user-attachments/files/31283915/The_Probable_and_the_Provable_Laurence_Jonathan_Cohen.1.pdf)
+[Prueba_y_verdad_en_el_derecho_Jordi_Ferrer_Beltrán.pdf (1).pdf](https://github.com/user-attachments/files/31283913/Prueba_y_verdad_en_el_derecho_Jordi_Ferrer_Beltran.pdf.1.pdf)
+# VERIFICA-[Ferrer Beltrán - 2007 - La valoración racional de la prueba.pdf](https://github.com/user-attachments/files/31284023/Ferrer.Beltran.-.2007.-.La.valoracion.racional.de.la.prueba.pdf)
+[2023 - Ley General del Sistema de Medios de Impugnación en Materia Electoral (LGSMIME).pdf](https://github.com/user-attachments/files/31284119/2023.-.Ley.General.del.Sistema.de.Medios.de.Impugnacion.en.Materia.Electoral.LGSMIME.pdf)
+[González Lagier - 2011 - Los hechos bajo sospecha Sobre la objetividad de los hechos y el razonamiento probatorio.pdf](https://github.com/user-attachments/files/31284058/Gonzalez.Lagier.-.2011.-.Los.hechos.bajo.sospecha.Sobre.la.objetividad.de.los.hechos.y.el.razonamiento.probatorio.pdf)
+[González Lagier - 2003 - La inferencia probatoria.pdf](https://github.com/user-attachments/files/31284049/Gonzalez.Lagier.-.2003.-.La.inferencia.probatoria.pdf)
+[Gascón Abellán - 1999 - Los hechos en el derecho bases argumentales de la prueba.pdf](https://github.com/user-attachments/files/31284045/Gascon.Abellan.-.1999.-.Los.hechos.en.el.derecho.bases.argumentales.de.la.prueba.pdf)
+[Ferrer Beltrán - 2021 - Prueba sin convicción Estándares de prueba y debido proceso.pdf](https://github.com/user-attachments/files/31284038/Ferrer.Beltran.-.2021.-.Prueba.sin.conviccion.Estandares.de.prueba.y.debido.proceso.pdf)
+[Andrés Ibáñez - 1992 - Acerca de la motivación de los hechos en la sentencia penal.pdf](https://github.com/user-attachments/files/31284032/Andres.Ibanez.-.1992.-.Acerca.de.la.motivacion.de.los.hechos.en.la.sentencia.penal.pdf)
