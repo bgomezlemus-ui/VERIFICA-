@@ -1,0 +1,20 @@
+{
+  "proyecto": "VERIFICA",
+  "actualizado": "AAAA-MM-DDTHH:MM:SSZ",
+  "fase": "exploracion",
+  "agregado_ponderado": null,
+  "componentes": {
+    "cobertura_doctrinal": { "peso": 10, "puntaje": null, "critico": "bibliografo-critico", "reporte": null },
+    "base_jurisprudencial": { "peso": 10, "puntaje": null, "critico": "jurisprudente-critico", "reporte": null },
+    "congruencia_metodologica": { "peso": 20, "puntaje": null, "critico": "metodologo-critico", "reporte": null },
+    "solidez_dogmatica": { "peso": 15, "puntaje": null, "critico": "dogmatico-critico", "reporte": null },
+    "calidad_manuscrito": { "peso": 15, "puntaje": null, "critico": "redactor-critico", "reporte": null },
+    "dictamen": { "peso": 25, "puntaje": null, "critico": "sinodales", "reporte": null },
+    "integridad_documental": { "peso": 5, "puntaje": null, "critico": "verificador", "reporte": null }
+  },
+  "capitulos": [],
+  "rondas": {},
+  "escalamientos": [],
+  "pendientes": [],
+  "ultima_entrega": null
+}

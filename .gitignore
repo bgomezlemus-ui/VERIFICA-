@@ -1,0 +1,42 @@
+# ==============================================================================
+# .gitignore — proyecto de tesis con Claude Code
+# ==============================================================================
+
+# Archivos temporales de Word y ofimática
+~$*.docx
+~$*.doc
+~$*.xlsx
+*.tmp
+
+# Artefactos de conversión
+*.aux
+*.log
+*.out
+*.toc
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Estado local de Claude Code (no se comparte entre equipos)
+.claude/settings.local.json
+.claude/state/*
+!.claude/state/*.example
+!.claude/state/.gitkeep
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Entregas intermedias: se versionan solo las entregas definitivas
+tesis/entregas/*_borrador_*.docx
+
+# Tableros generados
+tablero_proyecto.html
+reportes/**/*.html

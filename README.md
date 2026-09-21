@@ -1,16 +1,120 @@
-[De la prueba cientfica a la prueba pericial_ -- Vzquez, Carmen; -- 2021 -- dfd71a99d0288e9b783a9105a4898c62 -- Anna’s Archive (1).pdf](https://github.com/user-attachments/files/31283928/De.la.prueba.cientfica.a.la.prueba.pericial_.--.Vzquez.Carmen.--.2021.--.dfd71a99d0288e9b783a9105a4898c62.--.Anna.s.Archive.1.pdf)
-[Estándares_de_prueba_y_prueba_científica_Carmen_Vázquez (1).pdf](https://github.com/user-attachments/files/31283927/Estandares_de_prueba_y_prueba_cientifica_Carmen_Vazquez.1.pdf)
-[Memorias_sobre_jurisprudencia_electoral_criterios_emitidos_por_la_sala_superior_del_TEPJF_2016_2021.pdf](https://github.com/user-attachments/files/31283926/Memorias_sobre_jurisprudencia_electoral_criterios_emitidos_por_la_sala_superior_del_TEPJF_2016_2021.pdf)
+# VERIFICA
 
-[Truth_Error_and_Criminal_Law_ An_Essay_in_Legal_Laudan_Larry (1).pdf](https://github.com/user-attachments/files/31283925/Truth_Error_and_Criminal_Law_.An_Essay_in_Legal_Laudan_Larry.1.pdf)
+Andamiaje de Claude Code para una tesis de maestría en derecho electoral sobre
+la valoración racional de la prueba indiciaria. El repositorio reúne el acervo
+de fuentes, el manuscrito y un sistema de agentes que revisan el trabajo unos de
+otros antes de que cualquier apartado se considere terminado.
 
-[PRUEBA SIN CONVICCIÓN —ESTÁNDARES DE PRUEBA Y DEBIDO -- JORDI FERRAN BELTRAN -- 1ERA, 2021 -- Marcial Pons Ediciones Jurídicas y Sociales, S_A_ -- isbn13 9788413811079 -- 31922424f4392963fdc8b2ab91c47fa4 -- Ann (1).pdf](https://github.com/user-attachments/files/31283918/PRUEBA.SIN.CONVICCION.ESTANDARES.DE.PRUEBA.Y.DEBIDO.--.JORDI.FERRAN.BELTRAN.--.1ERA.2021.--.Marcial.Pons.Ediciones.Juridicas.y.Sociales.S_A_.--.isbn13.9788413811079.--.31922424f4392963fdc8b2ab91c47fa4.--.Ann.1.pdf)
-[The_Probable_and_the_Provable_Laurence_Jonathan_Cohen (1).pdf](https://github.com/user-attachments/files/31283915/The_Probable_and_the_Provable_Laurence_Jonathan_Cohen.1.pdf)
-[Prueba_y_verdad_en_el_derecho_Jordi_Ferrer_Beltrán.pdf (1).pdf](https://github.com/user-attachments/files/31283913/Prueba_y_verdad_en_el_derecho_Jordi_Ferrer_Beltran.pdf.1.pdf)
-# VERIFICA-[Ferrer Beltrán - 2007 - La valoración racional de la prueba.pdf](https://github.com/user-attachments/files/31284023/Ferrer.Beltran.-.2007.-.La.valoracion.racional.de.la.prueba.pdf)
-[2023 - Ley General del Sistema de Medios de Impugnación en Materia Electoral (LGSMIME).pdf](https://github.com/user-attachments/files/31284119/2023.-.Ley.General.del.Sistema.de.Medios.de.Impugnacion.en.Materia.Electoral.LGSMIME.pdf)
-[González Lagier - 2011 - Los hechos bajo sospecha Sobre la objetividad de los hechos y el razonamiento probatorio.pdf](https://github.com/user-attachments/files/31284058/Gonzalez.Lagier.-.2011.-.Los.hechos.bajo.sospecha.Sobre.la.objetividad.de.los.hechos.y.el.razonamiento.probatorio.pdf)
-[González Lagier - 2003 - La inferencia probatoria.pdf](https://github.com/user-attachments/files/31284049/Gonzalez.Lagier.-.2003.-.La.inferencia.probatoria.pdf)
-[Gascón Abellán - 1999 - Los hechos en el derecho bases argumentales de la prueba.pdf](https://github.com/user-attachments/files/31284045/Gascon.Abellan.-.1999.-.Los.hechos.en.el.derecho.bases.argumentales.de.la.prueba.pdf)
-[Ferrer Beltrán - 2021 - Prueba sin convicción Estándares de prueba y debido proceso.pdf](https://github.com/user-attachments/files/31284038/Ferrer.Beltran.-.2021.-.Prueba.sin.conviccion.Estandares.de.prueba.y.debido.proceso.pdf)
-[Andrés Ibáñez - 1992 - Acerca de la motivación de los hechos en la sentencia penal.pdf](https://github.com/user-attachments/files/31284032/Andres.Ibanez.-.1992.-.Acerca.de.la.motivacion.de.los.hechos.en.la.sentencia.penal.pdf)
+La arquitectura está adaptada de [clo-author](https://github.com/hugosantanna/clo-author),
+andamiaje de investigación empírica en economía, cuya lógica de pares
+trabajador-crítico, compuertas de calidad y simulación de dictamen se conserva.
+Lo sustituido es el dominio: donde el original identifica efectos causales y
+compila LaTeX, este identifica premisas normativas y jurisprudenciales y produce
+un `.docx` conforme a los criterios editoriales de Posgrado de la UMSNH.
+
+---
+
+## Arranque
+
+En una sesión de Claude Code abierta sobre este repositorio:
+
+```
+Lee CLAUDE.md y ayúdame a configurar el proyecto.
+```
+
+Después, cualquiera de estas dos vías:
+
+```
+/explorar entrevista        # levanta la especificación de la investigación
+/proyecto                   # flujo completo orquestado
+```
+
+---
+
+## Configuración inicial
+
+1. Complete los `[MARCADORES]` de `CLAUDE.md` con los datos del programa, el
+   título y la dirección de tesis
+2. Revise `.claude/references/perfil-dominio.md`: materia, líneas de
+   investigación, órganos jurisdiccionales y fuentes de consulta
+3. Elija el sistema de citas en `.claude/references/sistema-de-citas.md` y no lo
+   cambie a mitad del trabajo
+4. Ejecute `/normalizar bibliografia` para convertir el inventario del acervo en
+   bibliografía formateada
+
+---
+
+## Habilidades
+
+| Comando | Función |
+|---------|---------|
+| `/proyecto` | Flujo completo: protocolo → capítulos → dictamen → entrega |
+| `/explorar` | Doctrina, jurisprudencia, legislación y entrevista de protocolo |
+| `/disenar` | Protocolo, marco teórico, hipótesis y plan capitular |
+| `/redactar` | Redacción de apartados con las reglas de estilo del proyecto |
+| `/revisar` | Revisión de calidad de capítulos, citas y fuentes |
+| `/dictamen` | Dictamen simulado: director y dos sinodales |
+| `/atender` | Clasificación de observaciones y carta de respuesta |
+| `/defensa` | Presentación para el examen de grado |
+| `/entregar` | Compulsa final y generación del `.docx` |
+| `/normalizar` | Citas, bibliografía, formato y exportación |
+| `/bitacora` | Cierre de sesión y estado del proyecto |
+| `/congelar` | Bloqueo de directorios |
+| `/cuidado` | Bloqueo de órdenes destructivas |
+
+---
+
+## Agentes
+
+Dieciocho agentes en pares trabajador-crítico. Los críticos no editan archivos y
+los creadores no se califican a sí mismos. Si un par no converge en tres rondas,
+el asunto escala conforme a `.claude/rules/agentes.md`.
+
+| Fase | Trabajador | Crítico |
+|------|-----------|---------|
+| Exploración | Bibliógrafo | bibliografo-critico |
+| Exploración | Jurisprudente | jurisprudente-critico |
+| Diseño | Metodólogo | metodologo-critico |
+| Diseño | Dogmático | dogmatico-critico |
+| Elaboración | Redactor | redactor-critico |
+| Elaboración | Normalizador | Verificador |
+| Dictamen | Director + sinodal dogmático + sinodal metodológico | — |
+| Defensa | Expositor | expositor-critico |
+| Infraestructura | Orquestador, Verificador | — |
+
+---
+
+## Dictamen simulado
+
+`/dictamen` reproduce el trámite de revisión previo al examen de grado:
+
+1. El director realiza una revisión de entrada y decide si el trabajo se turna a
+   sinodales o se devuelve
+2. Dos sinodales dictaminan por separado, con disposiciones intelectuales
+   distintas: garantista, epistemológico, normativista, procesalista o empírica
+3. Cada observación mayor indica qué evidencia haría cambiar de opinión al
+   sinodal
+4. El director sintetiza y clasifica: INSUBSANABLE / SUBSANABLE / DE CRITERIO,
+   con acciones OBLIGATORIA / RECOMENDADA / OPTATIVA
+
+Modos adicionales: `--riguroso` para dictamen adversarial de preparación y
+`--r2` para la segunda vuelta con memoria de las observaciones previas.
+
+---
+
+## Acervo de fuentes
+
+El inventario de las obras cargadas al repositorio está en
+[`fuentes/acervo-digital.md`](fuentes/acervo-digital.md), con catorce registros
+de doctrina probatoria, jurisprudencia electoral y legislación. Las fichas de
+lectura se guardan en `fuentes/fichas/` con la misma clave del inventario.
+
+---
+
+## Advertencia sobre el alcance
+
+El andamiaje ordena el trabajo y lo somete a revisión, pero no sustituye la
+verificación humana. Toda cita normativa, todo criterio jurisprudencial y toda
+atribución doctrinal debe comprobarse contra la fuente antes de la entrega. Los
+invariantes de `.claude/rules/invariantes.md` existen para hacer explícita esa
+obligación, no para relevar de ella.
